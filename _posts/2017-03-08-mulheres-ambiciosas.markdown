@@ -1,7 +1,6 @@
 ---
 layout: post
 title:  "Mulheres Ambiciosas"
-comments: true
 date:   2017-03-08 10:00:52
 categories: convidadas
 ---
