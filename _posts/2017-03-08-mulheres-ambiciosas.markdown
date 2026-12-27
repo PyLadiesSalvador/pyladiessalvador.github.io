@@ -2,7 +2,7 @@
 layout: post
 title:  "Mulheres Ambiciosas"
 date:   2017-03-08 10:00:52
-categories: convidadas
+category: convidadas
 ---
 Olá pessoas, bem-vindos ao blog do Pyladies Salvador! :tada:
 É com imenso prazer que estreamos o nosso blog com um post super especial escrito pela **Letícia Portella!** 
