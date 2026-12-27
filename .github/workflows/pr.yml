@@ -1,0 +1,18 @@
+name: PR
+
+on:               
+  pull_request:
+    branches: [main]
+
+permissions:                 
+  contents: read
+
+jobs:
+  compile:                     
+    runs-on: ubuntu-latest     
+    timeout-minutes: 10        
+    steps:                    
+      - name: download code
+        uses: actions/checkout@v7
+      - name: compile
+        uses: actions/jekyll-build-pages@v1
