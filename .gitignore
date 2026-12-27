@@ -1,0 +1,9 @@
+# Site compilado pelo Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Dependências instaladas na pasta do projeto
+.bundle/
+vendor/

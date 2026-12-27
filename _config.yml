@@ -12,11 +12,9 @@ url: "https://pyladiessalvador.github.io"
 #
 # NB! Without this *nothing* will work, because it's used in every path :)
 
-# baseurl: /pyladiessalvador
+baseurl: ""
 
-# Google tracking id
 
-google-tracking-id: ""
 
 # Forces https everywhere in your website, except when you serve it locally
 # If you are not hosted on Github Pages, and your host doesn't support https
@@ -54,7 +52,7 @@ loop-count: False # Set False for infinite loop, or set any number for finite lo
 type-speed: 10
 start-delay: 200
 delete-delay: 5000
-lines: # You can add HTML Tags in the Text
+lines: # Texto simples: tags HTML são ignoradas
   - text: "Ensine coragem às meninas, não perfeição! - Reshma Saujani"
   - text: "Mudando o mundo escrevendo linhas de código!"
 
@@ -85,7 +83,6 @@ icon-192p: "/img/web-app/icon-192p.png"
 # Blog #
 ########
 
-enable-gesture-navigation: True
 
 post-preview-words: 96
 
@@ -102,9 +99,7 @@ pinterest-share: False
 pocket-share: False
 vkontakte-share: False
 
-disqus-shortname: "pyladiessa"
 
-syntax-highlight: True
 
 ############
 # Timeline #
@@ -157,14 +152,6 @@ social:
 
 err-404-img: "/img/labtocat.png"
 
-##################
-# GPG on Keybase #
-##################
-
-keybase-username: pyladiessa
-keybase-in-social: True
-keybase-in-footer: True
-
 ################################################################################
 
 # NB! Tread carefully if you want to change the variables below this point!
@@ -179,7 +166,7 @@ pages_list:
 
 # Exclusion list from the generated _site
 
-exclude: ["LICENSE", "README.md", "CONTRIBUTING", "CONTRIBUTORS", "scripts"]
+exclude: ["LICENSE", "README.md", "CONTRIBUTING", "CONTRIBUTORS", "scripts", "Gemfile", "Gemfile.lock", "vendor"]
 
 # Pagination path
 
@@ -190,6 +177,6 @@ paginate_path: "blog/page:num/"
 sass:
   style: compressed
 
-gems:
+plugins:
   - jekyll-paginate
   - jemoji
